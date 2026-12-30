@@ -56,4 +56,6 @@ To see the dashboard, download `docs/index.html` and open it in a browser. It wo
 
 This was a team project for a Business Intelligence course at Texas Tech University, Fall 2026.
 
+May led the project, tested the data sources and delivered the presentation. The pipeline code was written by a teammate, with her support.
+
 Data: Jolpica and OpenF1 (CC BY-NC-SA 4.0), Open-Meteo (CC BY 4.0) and Polymarket. The data here is shared for non-commercial, educational use. This project isn't affiliated with Formula 1.
