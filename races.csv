@@ -1,0 +1,71 @@
+season,round,race_name,date,time_utc,circuit_id,locality,country,latitude,longitude,collected
+2023,1,Bahrain Grand Prix,3/5/2023,15:00:00Z,bahrain,Sakhir,Bahrain,26.0325,50.5106,11/12/2026
+2023,2,Saudi Arabian Grand Prix,3/19/2023,17:00:00Z,jeddah,Jeddah,Saudi Arabia,21.6319,39.1044,11/12/2026
+2023,3,Australian Grand Prix,4/2/2023,05:00:00Z,albert_park,Melbourne,Australia,-37.8497,144.968,11/12/2026
+2023,4,Azerbaijan Grand Prix,4/30/2023,11:00:00Z,baku,Baku,Azerbaijan,40.3725,49.8533,11/12/2026
+2023,5,Miami Grand Prix,5/7/2023,19:30:00Z,miami,Miami,USA,25.9581,-80.2389,11/12/2026
+2023,6,Monaco Grand Prix,5/28/2023,13:00:00Z,monaco,Monte Carlo,Monaco,43.7347,7.42056,11/12/2026
+2023,7,Spanish Grand Prix,6/4/2023,13:00:00Z,catalunya,Barcelona,Spain,41.57,2.26111,11/12/2026
+2023,8,Canadian Grand Prix,6/18/2023,18:00:00Z,villeneuve,Montreal,Canada,45.5,-73.5228,11/12/2026
+2023,9,Austrian Grand Prix,7/2/2023,13:00:00Z,red_bull_ring,Spielberg,Austria,47.2197,14.7647,11/12/2026
+2023,10,British Grand Prix,7/9/2023,14:00:00Z,silverstone,Silverstone,UK,52.0786,-1.01694,11/12/2026
+2023,11,Hungarian Grand Prix,7/23/2023,13:00:00Z,hungaroring,Budapest,Hungary,47.5789,19.2486,11/12/2026
+2023,12,Belgian Grand Prix,7/30/2023,13:00:00Z,spa,Spa,Belgium,50.4372,5.97139,11/12/2026
+2023,13,Dutch Grand Prix,8/27/2023,13:00:00Z,zandvoort,Zandvoort,Netherlands,52.3888,4.54092,11/12/2026
+2023,14,Italian Grand Prix,9/3/2023,13:00:00Z,monza,Monza,Italy,45.6156,9.28111,11/12/2026
+2023,15,Singapore Grand Prix,9/17/2023,12:00:00Z,marina_bay,Marina Bay,Singapore,1.2914,103.864,11/12/2026
+2023,16,Japanese Grand Prix,9/24/2023,05:00:00Z,suzuka,Suzuka,Japan,34.8431,136.541,11/12/2026
+2023,17,Qatar Grand Prix,10/8/2023,17:00:00Z,losail,Lusail,Qatar,25.49,51.4542,11/12/2026
+2023,18,United States Grand Prix,10/22/2023,19:00:00Z,americas,Austin,USA,30.1328,-97.6411,11/12/2026
+2023,19,Mexico City Grand Prix,10/29/2023,20:00:00Z,rodriguez,Mexico City,Mexico,19.4042,-99.0907,11/12/2026
+2023,20,São Paulo Grand Prix,11/5/2023,17:00:00Z,interlagos,São Paulo,Brazil,-23.7036,-46.6997,11/12/2026
+2023,21,Las Vegas Grand Prix,11/19/2023,06:00:00Z,vegas,Las Vegas,USA,36.1147,-115.173,11/12/2026
+2023,22,Abu Dhabi Grand Prix,11/26/2023,13:00:00Z,yas_marina,Abu Dhabi,UAE,24.4672,54.6031,11/12/2026
+2024,1,Bahrain Grand Prix,3/2/2024,15:00:00Z,bahrain,Sakhir,Bahrain,26.0325,50.5106,11/12/2026
+2024,2,Saudi Arabian Grand Prix,3/9/2024,17:00:00Z,jeddah,Jeddah,Saudi Arabia,21.6319,39.1044,11/12/2026
+2024,3,Australian Grand Prix,3/24/2024,04:00:00Z,albert_park,Melbourne,Australia,-37.8497,144.968,11/12/2026
+2024,4,Japanese Grand Prix,4/7/2024,05:00:00Z,suzuka,Suzuka,Japan,34.8431,136.541,11/12/2026
+2024,5,Chinese Grand Prix,4/21/2024,07:00:00Z,shanghai,Shanghai,China,31.3389,121.22,11/12/2026
+2024,6,Miami Grand Prix,5/5/2024,20:00:00Z,miami,Miami,USA,25.9581,-80.2389,11/12/2026
+2024,7,Emilia Romagna Grand Prix,5/19/2024,13:00:00Z,imola,Imola,Italy,44.3439,11.7167,11/12/2026
+2024,8,Monaco Grand Prix,5/26/2024,13:00:00Z,monaco,Monte Carlo,Monaco,43.7347,7.42056,11/12/2026
+2024,9,Canadian Grand Prix,6/9/2024,18:00:00Z,villeneuve,Montreal,Canada,45.5,-73.5228,11/12/2026
+2024,10,Spanish Grand Prix,6/23/2024,13:00:00Z,catalunya,Barcelona,Spain,41.57,2.26111,11/12/2026
+2024,11,Austrian Grand Prix,6/30/2024,13:00:00Z,red_bull_ring,Spielberg,Austria,47.2197,14.7647,11/12/2026
+2024,12,British Grand Prix,7/7/2024,14:00:00Z,silverstone,Silverstone,UK,52.0786,-1.01694,11/12/2026
+2024,13,Hungarian Grand Prix,7/21/2024,13:00:00Z,hungaroring,Budapest,Hungary,47.5789,19.2486,11/12/2026
+2024,14,Belgian Grand Prix,7/28/2024,13:00:00Z,spa,Spa,Belgium,50.4372,5.97139,11/12/2026
+2024,15,Dutch Grand Prix,8/25/2024,13:00:00Z,zandvoort,Zandvoort,Netherlands,52.3888,4.54092,11/12/2026
+2024,16,Italian Grand Prix,9/1/2024,13:00:00Z,monza,Monza,Italy,45.6156,9.28111,11/12/2026
+2024,17,Azerbaijan Grand Prix,9/15/2024,11:00:00Z,baku,Baku,Azerbaijan,40.3725,49.8533,11/12/2026
+2024,18,Singapore Grand Prix,9/22/2024,12:00:00Z,marina_bay,Marina Bay,Singapore,1.2914,103.864,11/12/2026
+2024,19,United States Grand Prix,10/20/2024,19:00:00Z,americas,Austin,USA,30.1328,-97.6411,11/12/2026
+2024,20,Mexico City Grand Prix,10/27/2024,20:00:00Z,rodriguez,Mexico City,Mexico,19.4042,-99.0907,11/12/2026
+2024,21,São Paulo Grand Prix,11/3/2024,17:00:00Z,interlagos,São Paulo,Brazil,-23.7036,-46.6997,11/12/2026
+2024,22,Las Vegas Grand Prix,11/23/2024,06:00:00Z,vegas,Las Vegas,USA,36.1147,-115.173,11/12/2026
+2024,23,Qatar Grand Prix,12/1/2024,16:00:00Z,losail,Lusail,Qatar,25.49,51.4542,11/12/2026
+2024,24,Abu Dhabi Grand Prix,12/8/2024,13:00:00Z,yas_marina,Abu Dhabi,UAE,24.4672,54.6031,11/12/2026
+2025,1,Australian Grand Prix,3/16/2025,04:00:00Z,albert_park,Melbourne,Australia,-37.8497,144.968,11/12/2026
+2025,2,Chinese Grand Prix,3/23/2025,07:00:00Z,shanghai,Shanghai,China,31.3389,121.22,11/12/2026
+2025,3,Japanese Grand Prix,4/6/2025,05:00:00Z,suzuka,Suzuka,Japan,34.8431,136.541,11/12/2026
+2025,4,Bahrain Grand Prix,4/13/2025,15:00:00Z,bahrain,Sakhir,Bahrain,26.0325,50.5106,11/12/2026
+2025,5,Saudi Arabian Grand Prix,4/20/2025,17:00:00Z,jeddah,Jeddah,Saudi Arabia,21.6319,39.1044,11/12/2026
+2025,6,Miami Grand Prix,5/4/2025,20:00:00Z,miami,Miami,USA,25.9581,-80.2389,11/12/2026
+2025,7,Emilia Romagna Grand Prix,5/18/2025,13:00:00Z,imola,Imola,Italy,44.3439,11.7167,11/12/2026
+2025,8,Monaco Grand Prix,5/25/2025,13:00:00Z,monaco,Monte Carlo,Monaco,43.7347,7.42056,11/12/2026
+2025,9,Spanish Grand Prix,6/1/2025,13:00:00Z,catalunya,Barcelona,Spain,41.57,2.26111,11/12/2026
+2025,10,Canadian Grand Prix,6/15/2025,18:00:00Z,villeneuve,Montreal,Canada,45.5,-73.5228,11/12/2026
+2025,11,Austrian Grand Prix,6/29/2025,13:00:00Z,red_bull_ring,Spielberg,Austria,47.2197,14.7647,11/12/2026
+2025,12,British Grand Prix,7/6/2025,14:00:00Z,silverstone,Silverstone,UK,52.0786,-1.01694,11/12/2026
+2025,13,Belgian Grand Prix,7/27/2025,13:00:00Z,spa,Spa,Belgium,50.4372,5.97139,11/12/2026
+2025,14,Hungarian Grand Prix,8/3/2025,13:00:00Z,hungaroring,Budapest,Hungary,47.5789,19.2486,11/12/2026
+2025,15,Dutch Grand Prix,8/31/2025,13:00:00Z,zandvoort,Zandvoort,Netherlands,52.3888,4.54092,11/12/2026
+2025,16,Italian Grand Prix,9/7/2025,13:00:00Z,monza,Monza,Italy,45.6156,9.28111,11/12/2026
+2025,17,Azerbaijan Grand Prix,9/21/2025,11:00:00Z,baku,Baku,Azerbaijan,40.3725,49.8533,11/12/2026
+2025,18,Singapore Grand Prix,10/5/2025,12:00:00Z,marina_bay,Marina Bay,Singapore,1.2914,103.864,11/12/2026
+2025,19,United States Grand Prix,10/19/2025,19:00:00Z,americas,Austin,USA,30.1328,-97.6411,11/12/2026
+2025,20,Mexico City Grand Prix,10/26/2025,20:00:00Z,rodriguez,Mexico City,Mexico,19.4042,-99.0907,11/12/2026
+2025,21,São Paulo Grand Prix,11/9/2025,17:00:00Z,interlagos,São Paulo,Brazil,-23.7036,-46.6997,11/12/2026
+2025,22,Las Vegas Grand Prix,11/23/2025,04:00:00Z,vegas,Las Vegas,USA,36.1147,-115.173,11/12/2026
+2025,23,Qatar Grand Prix,11/30/2025,16:00:00Z,losail,Lusail,Qatar,25.49,51.4542,11/12/2026
+2025,24,Abu Dhabi Grand Prix,12/7/2025,13:00:00Z,yas_marina,Abu Dhabi,UAE,24.4672,54.6031,11/12/2026

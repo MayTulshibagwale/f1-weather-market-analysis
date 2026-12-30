@@ -1,0 +1,380 @@
+season,round,date,event_title,driver_name,prob_24h,prob_before,prob_final,collected
+2024,12,7/7/2024,British Grand Prix Winner,Max Verstappen ,0.45,0.305,0.005,11/12/2026
+2024,12,7/7/2024,British Grand Prix Winner,Lando Norris,0.34,0.295,0.005,11/12/2026
+2024,12,7/7/2024,British Grand Prix Winner,Oscar Piastri,0.0595,0.0305,0.005,11/12/2026
+2024,12,7/7/2024,British Grand Prix Winner,George Russell,0.055,0.195,0.005,11/12/2026
+2024,12,7/7/2024,British Grand Prix Winner,Lewis Hamilton ,0.0575,0.156,0.9995,11/12/2026
+2024,12,7/7/2024,British Grand Prix Winner,Charles Leclerc,0.0225,0.0075,0.5,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Max Verstappen,0.3,0.29,0.005,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Lando Norris,0.325,0.53,0.996,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Oscar Piastri,0.15,0.125,0.001,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Lewis Hamilton,0.11,0.008,0.005,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,George Russell,0.1,0.045,0.005,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Charles Leclerc,0.0295,0.0115,0.005,11/12/2026
+2024,15,8/25/2024,Dutch Grand Prix Winner,Carlos Sainz,0.0225,0.006,0.0005,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Max Verstappen,0.125,0.052,0.001,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Oscar Piastri,0.11,0.14,0.0075,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Lewis Hamilton,0.093,0.0645,0.001,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,George Russell,0.067,0.089,0.006,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Lando Norris,0.375,0.64,0.001,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Charles Leclerc,0.15,0.05,0.9955,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Carlos Sainz,0.0795,0.1925,0.0005,11/12/2026
+2024,16,9/1/2024,Italian Grand Prix Winner,Sergio Perez,0.0055,0.0175,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Lando Norris,0.335,0.0265,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Charles Leclerc,0.285,0.49,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Oscar Piastri,0.075,0.28,0.9955,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Max Verstappen,0.225,0.08,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Carlos Sainz ,0.1345,0.0645,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Lewis Hamilton,0.065,0.0195,0.0015,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,George Russell ,0.1335,0.0465,0.0005,11/12/2026
+2024,17,9/15/2024,Azerbaijan Grand Prix Winner,Sergio Perez,0.1535,0.0445,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Lando Norris,0.455,0.565,0.9995,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Oscar Piastri,0.12,0.075,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Charles Leclerc,0.265,0.026,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Carlos Sainz,0.105,0.0115,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Max Verstappen,0.09,0.2,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Lewis Hamilton ,0.054,0.085,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,George Russell,0.1535,0.0445,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Sergio Perez,0.028,0.0055,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Fernando Alonso,0.0115,0.0095,0.0005,11/12/2026
+2024,18,9/22/2024,Singapore Grand Prix Winner,Alexander Albon,0.011,0.003,0.0005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Lando Norris,0.37,0.265,0.0005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Oscar Piastri,0.145,0.04,0.0005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Max Verstappen,0.34,0.44,0.005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Charles Leclerc,0.1,0.065,0.9995,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Lewis Hamilton,0.19,0.016,0.0005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,George Russell,0.065,0.0145,0.0045,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Carlos Sainz,0.07,0.128,0.0005,11/12/2026
+2024,19,10/20/2024,United States Grand Prix Winner,Sergio Perez,0.101,0.033,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Lando Norris,0.38,0.26,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Charles Leclerc,0.22,0.165,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Max Verstappen,0.13,0.195,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Carlos Sainz,0.205,0.34,0.9995,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Oscar Piastri ,0.115,0.023,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,George Russell,0.066,0.013,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Lewis Hamilton,0.0375,0.0225,0.0005,11/12/2026
+2024,20,10/27/2024,Mexico City Grand Prix Winner,Sergio Perez,0.0175,0.005,0.0005,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Lando Norris,0.305,0.265,0.065,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Max Verstappen,0.26,0.145,0.15,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Charles Leclerc,0.25,0.255,0.24,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Carlos Sainz,0.107,0.125,0.3045,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Oscar Piastri,0.081,0.0665,0.0295,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Lewis Hamilton,0.0685,0.097,0.037,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,George Russell,0.0515,0.0965,0.211,11/12/2026
+2024,22,11/23/2024,Las Vegas Grand Prix Winner,Sergio Perez,0.0155,0.0095,0.0015,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Lando Norris,0.46,0.26,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Max Verstappen,0.08,0.265,0.9995,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Oscar Piastri,0.145,0.075,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,George Russell,0.16,0.35,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Lewis Hamilton,0.055,0.0365,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Charles Leclerc,0.095,0.0535,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Carlos Sainz,0.06,0.026,0.0005,11/12/2026
+2024,23,12/1/2024,Qatar Grand Prix Winner,Sergio Perez,0.0035,0.0055,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Max Verstappen,0.225,0.155,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Lando Norris,0.42,0.555,0.9985,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Charles Leclerc,0.04,0.014,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Oscar Piastri,0.15,0.185,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,George Russell,0.06,0.021,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Lewis Hamilton,0.055,0.0085,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Carlos Sainz,0.105,0.085,0.0005,11/12/2026
+2024,24,12/8/2024,Abu Dhabi Grand Prix Winner,Sergio Perez,0.01,0.009,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Lando Norris,0.44,0.13,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Oscar Piastri,0.395,0.695,0.9995,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Max Verstappen,0.09,0.0495,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,George Russell,0.0425,0.074,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Lewis Hamilton,0.021,0.008,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Charles Leclerc,0.036,0.0565,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Kimi Antonelli,0.011,0.0075,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Yuki Tsunoda,0.007,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Carlos Sainz,0.0055,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Alex Albon,0.006,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Jack Doohan,0.0005,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Pierre Gasly,0.006,0.013,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Oliver Bearman,0.006,0.0015,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Fernando Alonso,0.0015,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Esteban Ocon,0.002,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Gabriel Bortoleto,0.0005,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Lance Stroll,0.0005,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Liam Lawson,0.003,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Nico Hulkenberg,0.0005,0.0005,0.0005,11/12/2026
+2025,4,4/13/2025,Bahrain Grand Prix Winner,Isack Hadjar,0.0015,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Max Verstappen,0.09,0.41,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Yuki Tsunoda,0.004,0.0015,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Lewis Hamilton,0.0235,0.0045,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Charles Leclerc,0.0335,0.034,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,George Russell,0.05,0.079,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Andrea Kimi Antonelli,0.0195,0.0065,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Lando Norris,0.435,0.059,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Oscar Piastri,0.41,0.44,0.9995,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Fernando Alonso,0.0085,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Pierre Gasly,0.008,0.0045,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Jack Doohan,0.003,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Esteban Ocon,0.002,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Oliver Bearman,0.0095,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Nico Hülkenberg,0.0095,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Gabriel Bortoleto,0.0095,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Alexander Albon,0.0095,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Carlos Sainz Jr.,0.0065,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Liam Lawson,0.0015,0.0005,0.0005,11/12/2026
+2025,5,4/20/2025,Saudi Arabian Grand Prix Winner,Isack Hadjar,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Lando Norris,0.355,0.365,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Oscar Piastri,0.355,0.165,0.9995,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Charles Leclerc,0.025,0.0145,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Lewis Hamilton,0.025,0.0185,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Max Verstappen,0.175,0.375,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Liam Lawson,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Andrea Antonelli,0.044,0.0465,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,George Russell,0.0585,0.035,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Fernando Alonso,0.004,0.003,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Jack Doohan,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Pierre Gasly,0.0035,0.0015,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Esteban Ocon,0.0015,0.0075,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Oliver Bearman,0.006,0.0025,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Isack Hadjar,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Yuki Tsunoda,0.0025,0.002,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Alex Albon,0.002,0.01,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Carlos Sainz Jr.,0.0125,0.011,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Gabriel Bortoleto,0.0015,0.0005,0.0005,11/12/2026
+2025,6,5/4/2025,Miami Grand Prix Winner,Nico Hülkenberg,0.0015,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Lando Norris,0.18,0.55,0.9995,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Oscar Piastri,0.21,0.125,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Charles Leclerc,0.3,0.26,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Lewis Hamilton,0.042,0.0205,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Max Verstappen,0.25,0.053,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Liam Lawson,0.0015,0.001,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Andrea Antonelli,0.016,0.0025,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,George Russell,0.0205,0.005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Fernando Alonso,0.0055,0.0015,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Lance Stroll,0.0005,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Jack Doohan,0.0005,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Pierre Gasly,0.0025,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Esteban Ocon,0.0005,0.0025,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Oliver Bearman,0.0005,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Isack Hadjar,0.0025,0.006,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Yuki Tsunoda,0.0065,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Alex Albon,0.0025,0.0015,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Carlos Sainz Jr.,0.005,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Gabriel Bortoleto,0.0005,0.0005,0.0005,11/12/2026
+2025,8,5/25/2025,Monaco Grand Prix Winner,Nico Hülkenberg,0.0005,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Lando Norris,0.38,0.295,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Oscar Piastri,0.385,0.555,0.9995,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Charles Leclerc,0.026,0.0075,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Lewis Hamilton,0.0055,0.0135,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Max Verstappen,0.175,0.125,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Liam Lawson,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Andrea Antonelli,0.0135,0.0045,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,George Russell,0.049,0.0215,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Fernando Alonso,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Jack Doohan,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Pierre Gasly,0.0015,0.0015,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Esteban Ocon,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Oliver Bearman,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Isack Hadjar,0.0025,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Yuki Tsunoda,0.0005,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Alex Albon,0.0025,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Carlos Sainz Jr.,0.0025,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Gabriel Bortoleto,0.0015,0.0005,0.0005,11/12/2026
+2025,9,6/1/2025,Spanish Grand Prix Winner,Nico Hülkenberg,0.002,0.0005,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Oscar Piastri,0.36,0.34,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Lando Norris,0.325,0.07,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Max Verstappen,0.215,0.335,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Charles Leclerc,0.026,0.017,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Lewis Hamilton,0.0085,0.021,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,George Russell,0.092,0.224,0.9995,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Andrea Kimi Antonelli,0.0155,0.013,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Yuki Tsunoda,0.0015,0.0005,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Isack Hadjar,0.0035,0.0005,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Carlos Sainz,0.011,0.0005,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Alexander Albon,0.0205,0.001,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Fernando Alonso,0.002,0.002,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Pierre Gasly,0.0005,0.001,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Liam Lawson,0.0005,0.001,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Oliver Bearman,0.0005,0.001,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Lance Stroll,0.0005,0.0015,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Franco Colapinto,0.0005,0.0005,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Esteban Ocon,0.0005,0.001,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Nico Hulkenberg,0.0005,0.0015,0.0005,11/12/2026
+2025,10,6/15/2025,F1 Canadian Grand Prix Winner ,Gabriel Bortoleto,0.0005,0.001,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Oscar Piastri,0.31,0.19,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Lando Norris,0.42,0.675,0.9995,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Max Verstappen,0.185,0.0385,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,George Russell,0.05,0.0155,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Charles Leclerc,0.0245,0.0705,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Andrea Kimi Antonelli,0.0025,0.003,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Lewis Hamilton,0.0035,0.0155,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Yuki Tsunoda,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Fernando Alonso,0.0015,0.002,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Carlos Sainz,0.0015,0.002,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Alexander Albon,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Isack Hadjar,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Pierre Gasly,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Oliver Bearman,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Liam Lawson,0.0015,0.0015,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Franco Colapinto,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Esteban Ocon,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Nico Hulkenberg,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,11,6/29/2025,F1 Austrian Grand Prix Winner ,Gabriel Bortoleto,0.0015,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Oscar Piastri,0.305,0.33,0.0025,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Lando Norris,0.31,0.2,0.999,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Max Verstappen,0.115,0.33,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,George Russell,0.055,0.0305,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Charles Leclerc,0.0985,0.028,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Lewis Hamilton,0.11,0.0735,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Andrea Kimi Antonelli,0.008,0.0055,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Fernando Alonso,0.0005,0.0025,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Yuki Tsunoda,0.005,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Nico Hulkenberg,0.0005,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Isack Hadjar,0.027,0.0025,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Carlos Sainz,0.002,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Alexander Albon,0.005,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Pierre Gasly,0.005,0.005,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Oliver Bearman,0.0055,0.002,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Liam Lawson,0.0005,0.0035,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Franco Colapinto,0.005,0.0005,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Esteban Ocon,0.005,0.0015,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Lance Stroll,0.0005,0.002,0.0005,11/12/2026
+2025,12,7/6/2025,F1 British Grand Prix Winner ,Gabriel Bortoleto,0.005,0.002,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Oscar Piastri,0.475,0.385,0.9995,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Lando Norris,0.235,0.415,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Max Verstappen,0.21,0.145,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Lewis Hamilton,0.0185,0.0065,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Charles Leclerc,0.013,0.0405,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,George Russell,0.0235,0.0175,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Andrea Kimi Antonelli,0.002,0.0005,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Yuki Tsunoda,0.002,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Pierre Gasly,0.0015,0.002,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Nico Hulkenberg,0.002,0.0005,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Liam Lawson,0.0015,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Isack Hadjar,0.0005,0.0025,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Fernando Alonso,0.0015,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Carlos Sainz,0.002,0.002,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Alexander Albon,0.0015,0.0025,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Lance Stroll,0.001,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Gabriel Bortoleto,0.0005,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Oliver Bearman,0.0005,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Franco Colapinto,0.0005,0.0015,0.0005,11/12/2026
+2025,13,7/27/2025,F1 Belgian Grand Prix Winner ,Esteban Ocon,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Oscar Piastri,0.455,0.445,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Lando Norris,0.425,0.29,0.9995,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Max Verstappen,0.055,0.016,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Lewis Hamilton,0.0295,0.0065,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Fernando Alonso,0.0015,0.0125,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Charles Leclerc,0.06,0.175,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Oliver Bearman,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,George Russell,0.007,0.032,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Andrea Kimi Antonelli,0.0035,0.005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Esteban Ocon,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Yuki Tsunoda,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Gabriel Bortoleto,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Pierre Gasly,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Nico Hulkenberg,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Liam Lawson,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Isack Hadjar,0.0005,0.002,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Carlos Sainz,0.0005,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Lance Stroll,0.0005,0.0025,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Franco Colapinto,0.0035,0.0005,0.0005,11/12/2026
+2025,14,8/3/2025,F1 Hungarian Grand Prix Winner ,Alexander Albon,0.0005,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Oscar Piastri,0.365,0.61,0.9995,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Lando Norris,0.53,0.315,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Max Verstappen,0.065,0.06,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Charles Leclerc,0.032,0.0075,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,George Russell,0.026,0.016,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Lewis Hamilton,0.0065,0.0075,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Andrea Kimi Antonelli,0.0025,0.0025,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Fernando Alonso,0.024,0.0035,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Yuki Tsunoda,0.001,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Liam Lawson,0.0015,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Isack Hadjar,0.0015,0.0035,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Carlos Sainz,0.0015,0.0015,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Alexander Albon,0.002,0.001,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Pierre Gasly,0.001,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Oliver Bearman,0.001,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Nico Hulkenberg,0.001,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Gabriel Bortoleto,0.0015,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Franco Colapinto,0.0015,0.0005,0.0005,11/12/2026
+2025,15,8/31/2025,F1 Dutch Grand Prix Winner ,Esteban Ocon,0.0025,0.0015,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Oscar Piastri,0.39,0.265,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Lando Norris,0.37,0.365,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Max Verstappen,0.085,0.315,0.9995,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Charles Leclerc,0.135,0.0325,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,George Russell,0.0235,0.015,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Lewis Hamilton,0.0195,0.0035,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Andrea Kimi Antonelli,0.0195,0.0055,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Fernando Alonso,0.003,0.0015,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Yuki Tsunoda,0.023,0.0025,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Liam Lawson,0.0235,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Lance Stroll,0.0015,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Isack Hadjar,0.0215,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Carlos Sainz,0.0125,0.002,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Alexander Albon,0.013,0.0015,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Pierre Gasly,0.0215,0.001,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Oliver Bearman,0.023,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Nico Hulkenberg,0.0015,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Gabriel Bortoleto,0.003,0.003,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Franco Colapinto,0.015,0.0005,0.0005,11/12/2026
+2025,16,9/7/2025,F1 Italian Grand Prix Winner ,Esteban Ocon,0.0015,0.0005,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Oscar Piastri,0.295,0.085,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Lando Norris,0.28,0.135,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Max Verstappen,0.21,0.655,0.9995,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Charles Leclerc,0.14,0.024,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,George Russell,0.0355,0.0295,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Lewis Hamilton,0.054,0.0095,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Andrea Kimi Antonelli,0.008,0.018,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Fernando Alonso,0.007,0.0005,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Yuki Tsunoda,0.0075,0.0005,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Liam Lawson,0.02,0.0065,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Lance Stroll,0.0015,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Isack Hadjar,0.0025,0.0025,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Carlos Sainz,0.0015,0.026,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Alexander Albon,0.0015,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Pierre Gasly,0.006,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Oliver Bearman,0.0005,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Nico Hulkenberg,0.001,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Gabriel Bortoleto,0.02,0.001,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Franco Colapinto,0.0005,0.0005,0.0005,11/12/2026
+2025,17,9/21/2025,F1 Azerbaijan Grand Prix Winner ,Esteban Ocon,0.0065,0.001,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Piastri,0.305,0.145,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Norris,0.28,0.0415,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Verstappen,0.355,0.435,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Leclerc,0.0295,0.0065,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Russell,0.0325,0.3625,0.9995,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Hamilton,0.0105,0.009,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Antonelli,0.005,0.0145,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Alonso,0.015,0.0035,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Tsunoda,0.0005,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Lawson,0.0005,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Stroll,0.004,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Hadjar,0.003,0.0005,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Sainz,0.0055,0.0025,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Albon,0.004,0.001,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Gasly,0.004,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Bearman,0.0035,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Hulkenberg,0.001,0.0045,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Bortoleto,0.0035,0.001,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Colapinto,0.0035,0.0005,0.0005,11/12/2026
+2025,18,10/5/2025,F1 Singapore Grand Prix Winner,Ocon,0.002,0.0005,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Oscar Piastri,0.215,0.041,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Lando Norris,0.31,0.275,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Max Verstappen,0.405,0.625,0.9995,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Charles Leclerc,0.017,0.034,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,George Russell,0.055,0.0395,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Lewis Hamilton,0.007,0.013,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Andrea Kimi Antonelli,0.008,0.0055,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Fernando Alonso,0.0065,0.0055,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Yuki Tsunoda,0.005,0.003,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Liam Lawson,0.007,0.0025,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Lance Stroll,0.0005,0.0005,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Isack Hadjar,0.0035,0.001,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Carlos Sainz,0.01,0.002,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Alexander Albon,0.004,0.004,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Pierre Gasly,0.007,0.001,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Oliver Bearman,0.008,0.0075,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Nico Hulkenberg,0.0075,0.01,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Gabriel Bortoleto,0.008,0.001,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Franco Colapinto,0.008,0.001,0.0005,11/12/2026
+2025,19,10/19/2025,United States Grand Prix Winner,Esteban Ocon,0.008,0.0005,0.0005,11/12/2026
